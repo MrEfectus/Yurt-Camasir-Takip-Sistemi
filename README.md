@@ -43,3 +43,8 @@ python Yurt_Camasir_Makine_Sistemi.py
 ## NOT
 
 Bu proje eğitim amaçlı geliştirilmiş basit bir terminal uygulamasıdır.
+
+
+## AUTHOR
+
+MrEfectus
