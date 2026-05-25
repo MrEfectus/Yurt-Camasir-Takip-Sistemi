@@ -1,0 +1,11 @@
+2026-05-25 14:42:25.441839 -> ogrenci1 giriş yaptı.
+2026-05-25 14:42:33.521985 -> ogrenci1 kullanıcısı rezervasyon oluşturdu.
+2026-05-25 14:42:44.590539 -> ogrenci1 kullanıcısı rezervasyon oluşturdu.
+2026-05-25 14:43:37.980308 -> ogrenci1 giriş yaptı.
+2026-05-25 14:43:48.907170 -> ogrenci1 rezervasyon iptal etti.
+2026-05-25 14:44:10.905980 -> ogrenci1 kullanıcısı rezervasyon oluşturdu.
+2026-05-25 14:44:26.556070 -> admin giriş yaptı.
+2026-05-25 14:44:39.819248 -> Makine2 durumu Arızalı olarak güncellendi.
+2026-05-25 14:44:53.176115 -> ogrenci1 giriş yaptı.
+2026-05-25 14:45:12.139068 -> ogrenci1 rezervasyon iptal etti.
+2026-05-25 14:45:19.955294 -> ogrenci1 rezervasyon iptal etti.
